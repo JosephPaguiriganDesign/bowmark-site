@@ -31,19 +31,20 @@
   }
   .wrap { max-width: 720px; margin: 0 auto; padding: 36px 22px 72px; }
   .nav {
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px;
     padding-bottom: 18px; border-bottom: 1px solid var(--limestone); margin-bottom: 36px;
   }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
   .brand img { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--limestone); }
   .brand span {
-    font-family: "Cormorant Garamond", Georgia, serif; font-size: 22px; font-weight: 600;
-    letter-spacing: 0.14em; text-transform: uppercase;
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 21px; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase;
   }
-  .nav-links { display: flex; gap: 18px; }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
   .nav-links a {
     color: var(--stone); text-decoration: none; font-size: 12px;
-    letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600;
+    white-space: nowrap;
   }
   .nav-links a:hover, .nav-links a.active { color: var(--ink); }
   .eyebrow {
@@ -99,7 +100,7 @@
       <ul>
         <li><strong>Local Lists (Before Publishing):</strong> Edits and wishes you create stay on your iPhone until you choose to publish a private share link.</li>
         <li><strong>Anonymous Owner Token (On Publish Only):</strong> The first time you publish a private guest link, Bowmark generates a random, anonymous owner token on your iPhone and stores it securely in the iOS Keychain. There is no Sign in with Apple, no email, and no password. The token is sent only with requests that manage or delete your published edits, so only your device can change or remove them.</li>
-        <li><strong>Published Edit Data:</strong> Edit title, honoree first name, birthday date, spoiler setting, wish titles, optional store links, notes, and any item photos you upload.</li>
+        <li><strong>Published Edit Data:</strong> Edit title, honoree first name, birthday date, spoiler setting, gift titles, optional store links, notes, and any item photos you upload.</li>
         <li><strong>Guest Reservations (Zero Login):</strong> When a guest reserves a gift in Safari, we store their entered first name, optional note, and thank-you opt-in preference. A signed token is stored locally in the guest’s browser so they can release their own reservation.</li>
       </ul>
     </div>
@@ -113,13 +114,13 @@
     <h2>4. Infrastructure &amp; Security</h2>
     <p>Published edits and uploaded photos are hosted on Cloudflare Workers, D1, and R2 over HTTPS/TLS. Every shared guest page includes <code>noindex, nofollow</code> headers so private links are not indexed by search engines.</p>
 
-    <h2>5. Permanent Account Deletion (Apple Guideline 5.1.1(v))</h2>
+    <h2>5. Permanent Data Deletion</h2>
     <div class="card accent">
       <p>You can permanently delete your account at any time inside the iPhone app under <strong>Settings → Delete All Data</strong>. Confirming deletion immediately erases your anonymous owner token from the iOS Keychain, removes your user record, all published birthday edits, saved wishes, guest reservations, and hosted images, and disables every shared link permanently.</p>
     </div>
 
     <h2>6. Contact</h2>
-    <p>Questions about privacy or data removal? Email <a href="mailto:support@bowmark.app" style="color:var(--ink);">support@bowmark.app</a>.</p>
+    <p>Questions about privacy or data removal? Email <a href="mailto:josephpaguirigan@gmail.com" style="color:var(--ink);">josephpaguirigan@gmail.com</a>.</p>
 
     <footer class="footer">
       <span>© 2026 Bowmark · Joseph Paguirigan</span>

@@ -32,19 +32,20 @@
   }
   .wrap { max-width: 720px; margin: 0 auto; padding: 36px 22px 72px; }
   .nav {
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px;
     padding-bottom: 18px; border-bottom: 1px solid var(--limestone); margin-bottom: 36px;
   }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
   .brand img { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--limestone); }
   .brand span {
-    font-family: "Cormorant Garamond", Georgia, serif; font-size: 22px; font-weight: 600;
-    letter-spacing: 0.14em; text-transform: uppercase;
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 21px; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase;
   }
-  .nav-links { display: flex; gap: 18px; }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
   .nav-links a {
     color: var(--stone); text-decoration: none; font-size: 12px;
-    letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600;
+    white-space: nowrap;
   }
   .nav-links a:hover, .nav-links a.active { color: var(--ink); }
   .eyebrow {
@@ -95,6 +96,10 @@
     <h1>A calmer way to share a birthday list.</h1>
     <p>Bowmark is a thoughtfully designed birthday wishlist app built for birthdays of all ages—without the clutter, ads, or awkward account walls.</p>
 
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:22px 0 8px;">
+      <span class="pill">Coming Soon on the App Store</span>
+      <a href="https://josephpaguirigandesign.github.io/bowmark-demo/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;">Try Interactive Web Demo &#8599;</a>
+    </div>
     <div class="grid">
       <div class="card">
         <p class="eyebrow">01 · ONE-TAP SAVE</p>
