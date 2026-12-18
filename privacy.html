@@ -98,7 +98,7 @@
     <div class="card">
       <ul>
         <li><strong>Local Lists (Before Publishing):</strong> Edits and wishes you create stay on your iPhone until you choose to publish a private share link.</li>
-        <li><strong>Sign in with Apple (On Publish Only):</strong> When you publish a private guest link, we authenticate with Sign in with Apple to associate your edits with an opaque Apple user identifier so only you can manage or delete them.</li>
+        <li><strong>Anonymous Owner Token (On Publish Only):</strong> The first time you publish a private guest link, Bowmark generates a random, anonymous owner token on your iPhone and stores it securely in the iOS Keychain. There is no Sign in with Apple, no email, and no password. The token is sent only with requests that manage or delete your published edits, so only your device can change or remove them.</li>
         <li><strong>Published Edit Data:</strong> Edit title, honoree first name, birthday date, spoiler setting, wish titles, optional store links, notes, and any item photos you upload.</li>
         <li><strong>Guest Reservations (Zero Login):</strong> When a guest reserves a gift in Safari, we store their entered first name, optional note, and thank-you opt-in preference. A signed token is stored locally in the guest’s browser so they can release their own reservation.</li>
       </ul>
@@ -115,7 +115,7 @@
 
     <h2>5. Permanent Account Deletion (Apple Guideline 5.1.1(v))</h2>
     <div class="card accent">
-      <p>You can permanently delete your account at any time inside the iPhone app under <strong>Settings → Account → Delete Account</strong>. Confirming deletion immediately revokes your Sign in with Apple connection, erases your user record, all published birthday edits, saved wishes, guest reservations, and hosted images, and disables every shared link permanently.</p>
+      <p>You can permanently delete your account at any time inside the iPhone app under <strong>Settings → Delete All Data</strong>. Confirming deletion immediately erases your anonymous owner token from the iOS Keychain, removes your user record, all published birthday edits, saved wishes, guest reservations, and hosted images, and disables every shared link permanently.</p>
     </div>
 
     <h2>6. Contact</h2>
